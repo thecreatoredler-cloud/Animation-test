@@ -2,6 +2,8 @@
 
 This repository makes vertical (9:16) 2.5D animated story videos that run in Three.js in a mobile browser and are published with GitHub Pages. The owner's phone (Motorola Edge 50 Fusion, Adreno 710, Android Chrome) is the render device. Their computer is too weak to render, so never assume Blender, Remotion, Node.js or a render server on their side.
 
+**Owner override (2026-12-07): Blender is allowed.** The owner has decided that the Blender pipeline in the uploaded skills (blender-render-farm, zack-3d-short, blender-walk-example) overrides the "no Blender" rule in this file and in `ANIMATION_STANDARD.md` §8. Blender (5.x, via the `bpy` module or the desktop app) may build scenes, and the videos may be rendered offline to MP4 on cloud GPUs (Colab, Kaggle) or on the owner's PC. Every other rule in this file and in the standard still applies: the production plan and approval, the QA process, original characters and stories, and the naming rules.
+
 ## The quality standard is mandatory
 
 @ANIMATION_STANDARD.md
